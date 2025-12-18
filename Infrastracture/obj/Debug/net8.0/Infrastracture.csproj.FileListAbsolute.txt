@@ -1,0 +1,13 @@
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.AssemblyInfoInputs.cache
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.AssemblyInfo.cs
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.csproj.CoreCompileInputs.cache
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.sourcelink.json
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\bin\Debug\net8.0\Infrastracture.deps.json
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\bin\Debug\net8.0\Infrastracture.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\bin\Debug\net8.0\Infrastracture.pdb
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\refint\Infrastracture.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.pdb
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\ref\Infrastracture.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\Infrastracture\obj\Debug\net8.0\Infrastracture.csproj.AssemblyReference.cache

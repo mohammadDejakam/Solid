@@ -1,0 +1,16 @@
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.csproj.AssemblyReference.cache
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.AssemblyInfoInputs.cache
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.AssemblyInfo.cs
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.csproj.CoreCompileInputs.cache
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.sourcelink.json
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\bin\Debug\net8.0\BusinessLogic.deps.json
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\bin\Debug\net8.0\BusinessLogic.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\bin\Debug\net8.0\BusinessLogic.pdb
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\bin\Debug\net8.0\Infrastracture.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\bin\Debug\net8.0\Infrastracture.pdb
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\Business.CF5D6E35.Up2Date
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\refint\BusinessLogic.dll
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\BusinessLogic.pdb
+F:\Projects\rmq-batch-to-mongo\src\ProducerWorker\Presentation\BusinessLogic\obj\Debug\net8.0\ref\BusinessLogic.dll

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Presentation", "Presentation\Presentation.csproj", "{5F837134-9D48-470B-B6B7-F47DABDCFB79}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLogic", "BusinessLogic\BusinessLogic.csproj", "{7C3FB7CA-532B-4460-B27C-D069409A60C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastracture", "Infrastracture\Infrastracture.csproj", "{E355060D-FB72-4CA6-BA10-F0FCBD1B2DBE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F837134-9D48-470B-B6B7-F47DABDCFB79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F837134-9D48-470B-B6B7-F47DABDCFB79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F837134-9D48-470B-B6B7-F47DABDCFB79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F837134-9D48-470B-B6B7-F47DABDCFB79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C3FB7CA-532B-4460-B27C-D069409A60C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C3FB7CA-532B-4460-B27C-D069409A60C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C3FB7CA-532B-4460-B27C-D069409A60C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C3FB7CA-532B-4460-B27C-D069409A60C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E355060D-FB72-4CA6-BA10-F0FCBD1B2DBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E355060D-FB72-4CA6-BA10-F0FCBD1B2DBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E355060D-FB72-4CA6-BA10-F0FCBD1B2DBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E355060D-FB72-4CA6-BA10-F0FCBD1B2DBE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
